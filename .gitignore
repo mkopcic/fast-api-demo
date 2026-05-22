@@ -5,3 +5,16 @@ node_modules/
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+
+# Local environment
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend build
+frontend/dist/
+frontend/node_modules/
+
+# Logs
+*.log
